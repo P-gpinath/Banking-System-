@@ -1,0 +1,16 @@
+# Java build files
+*.class
+bin/
+out/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data files (optional)
+data.bin
